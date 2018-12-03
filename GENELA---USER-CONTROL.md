@@ -163,10 +163,12 @@ seccion que permite personalizar los colores principales de GENELA.
 
 ### Estructura de ejemplo
 
-`GENELA_sideBar_sdtContentData
+`
+GENELA_sideBar_sdtContentData
 
 {
-Profile
+
+	Profile
 
 	{
 		icon = "" /*icon value*/
