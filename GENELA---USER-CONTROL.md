@@ -105,5 +105,7 @@ Esta versión tiene todas las funcionalidades, y su limitación es solo que apar
 * JQuery   
 * y más ...   
 
+***
+
 ### **3- Activación**
 
