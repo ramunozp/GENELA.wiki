@@ -161,10 +161,9 @@ seccion que permite personalizar los colores principales de GENELA.
 
 --nota: Los colores soportados son en formato RGB y HEX.
 
-Estructura de ejemplo
-----------------------
+### Estructura de ejemplo
 
-GENELA_sideBar_sdtContentData
+`GENELA_sideBar_sdtContentData
 {
 	Profile
 	{
@@ -197,7 +196,6 @@ GENELA_sideBar_sdtContentData
 						}
 					}
 				}
-
 			}
 		}
 	}
@@ -205,16 +203,11 @@ GENELA_sideBar_sdtContentData
 	urlLogout = GENELA_Logout.Link()
 	themeColorCustom
 	{
-		color1 = "#660009" /*color1 base value*/
-		color2 = "#592727" /*color2 menu value*/
-		color3 = "#FFE900" /*color3 activate value*/
+		color1 = "#660009" 
+		color2 = "#592727"
+		color3 = "#FFE900" 
 	}
-}
-
-
-
-
-
+`}`
 
 2- TOPBAR
 Esta barra permite visualizar en que opcion de menu se esta, mostrando el titulo del objeto cargado. 
