@@ -59,67 +59,52 @@ seccion que permite personalizar los colores principales de GENELA.
 ### Estructura de ejemplo
 
 `
-GENELA_sideBar_sdtContentData
-
-{
-
-	Profile
-
-	{
-		icon = "" /*icon value*/
-
-		title = "GENELA" /*title value*/
-
-		pic = GENELA_user.Link() /*pic value*/
-
-		name = "Rodo!"/*name value*/
-
-		msg = "Welcome..." /*msg value*/
-
-	}
-
-	Category
-
-	{
-
-		CategoryItem
-
-		{
-			id = 1
-			name = "Category One" /*name value*/
-			Menu
-			{
-				MenuItem
-
-				{
-					id = 1
-					name = "Demos" /*name value*/
-					icon = "fa fa-home"
-					subMenu
-
-					{
-						subMenuItem
-
-						{
-							id = 1
-							name = "Notify" /*name value*/
-							url = ADDONS_Notify.Link() /*url value*/
-						}
-					}
-				}
-			}
-		}
-	}
-	version = 'version: x.x.x'
-	urlLogout = GENELA_Logout.Link()
-
-	themeColorCustom
-	{
-		color1 = "#660009" 
-		color2 = "#592727"
-		color3 = "#FFE900" 
-	}
-}`
+> GENELA_sideBar_sdtContentData
+> {
+> 	Profile
+> 	{
+> 		icon = "" 
+> 		title = "GENELA"
+> 		pic = GENELA_user.Link()
+> 		name = "Rodo!"
+> 		msg = "Welcome..." 
+> 	}
+> 	Category
+> 	{
+> 		CategoryItem
+> 		{
+> 			id = 1
+> 			name = "Category One" 
+> 			Menu
+> 			{
+> 				MenuItem
+> 				{
+> 					id = 1
+> 					name = "Demos" 
+> 					icon = "fa fa-home"
+> 					subMenu
+> 					{
+> 						subMenuItem
+> 						{
+> 							id = 1
+> 							name = "Notify" 
+> 							url = ADDONS_Notify.Link() 
+> 						}
+> 					}
+> 				}
+> 			}
+> 		}
+> 	}
+> 	version = 'version: x.x.x'
+> 	urlLogout = GENELA_Logout.Link()
+> 	themeColorCustom
+> 	{
+> 		color1 = "#660009" 
+> 		color2 = "#592727"
+> 		color3 = "#FFE900" 
+> 	}
+> }
+`
 
 2- TOPBAR
 Esta barra permite visualizar en que opcion de menu se esta, mostrando el titulo del objeto cargado. 
