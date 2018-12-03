@@ -40,62 +40,60 @@ sección que define el botón de desconexión en este menu. No esta disponible e
 
 ### Estructura de ejemplo
 
-
-GENELA_topBar_sdtContentData
-
-{
-
-    TitleInfo
+    GENELA_topBar_sdtContentData
     
-	{
+    {
+    
+        TitleInfo
         
-		leftSep = '<i class="fa fa-angle-double-left" aria-hidden="true"></i>' /*left Sep value*/
-        
-		rightSep = '<i class="fa fa-angle-double-right" aria-hidden="true"></i>' /*right Sep value*/
-    
-	}
-    
-	Panel
-    
-	{
-        buttonIco = '<i class="fa fa-wrench" aria-hidden="true"></i>' /*button Ico value*/
-        
-		imgProfile = GENELA_user.Link() /*img Profile value*/
-        
-		nameProfile = 'Rodo!' /*name Profile value*/
-        profile = 'Developer | Designer | Full Stack' /*profile value*/
-    
-	}
-    
-	Options
-    
-	{
-        
-		OptionsItem
-        
-		{
+    	{
             
-			ico = '<i class="fa fa-user" aria-hidden="true"></i>' /*ico value*/
+    		leftSep = '<i class="fa fa-angle-double-left" aria-hidden="true"></i>' /*left Sep value*/
             
-			name = 'Perfil' /*name value*/
+    		rightSep = '<i class="fa fa-angle-double-right" aria-hidden="true"></i>' /*right Sep value*/
+        
+    	}
+        
+    	Panel
+        
+    	{
+            buttonIco = '<i class="fa fa-wrench" aria-hidden="true"></i>' /*button Ico value*/
             
-			url = GENELA_Profile.Link() /*url value*/
+    		imgProfile = GENELA_user.Link() /*img Profile value*/
+            
+    		nameProfile = 'Rodo!' /*name Profile value*/
+            profile = 'Developer | Designer | Full Stack' /*profile value*/
         
-		}
-    
-	}
-    
-	Logout
-    
-	{
+    	}
         
-		ico = '<i class="fa fa-sign-out" aria-hidden="true"></i>' /*ico value*/
+    	Options
         
-		name = 'Logout' /*name value*/
+    	{
+            
+    		OptionsItem
+            
+    		{
+                
+    			ico = '<i class="fa fa-user" aria-hidden="true"></i>' /*ico value*/
+                
+    			name = 'Perfil' /*name value*/
+                
+    			url = GENELA_Profile.Link() /*url value*/
+            
+    		}
         
-		url = GENELA_Logout.Link() /*url value*/
+    	}
+        
+    	Logout
+        
+    	{
+            
+    		ico = '<i class="fa fa-sign-out" aria-hidden="true"></i>' /*ico value*/
+            
+    		name = 'Logout' /*name value*/
+            
+    		url = GENELA_Logout.Link() /*url value*/
+        
+    	}
     
-	}
-
-}
-
+    }
