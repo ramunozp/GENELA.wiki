@@ -7,7 +7,7 @@ User control para proyectos GeneXus 10 Evolution 3 y GeneXus 15.
 1. Notas importantes
 1. Historia
 1. Activación
-1. GENELA UC
+1. SideBar
 1. TopBar
 1. Notify
 1. Sweet Alert
