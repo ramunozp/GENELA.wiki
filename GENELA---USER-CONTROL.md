@@ -4,7 +4,7 @@ User control para proyectos GeneXus 10 Evolution 3 y GeneXus 15.
 ## Manual basico
 
 ### indice
-1. Notas importantes
+1. [Notas Importantes](https://github.com/ramunozp/GENELA/wiki/GENELA---USER-CONTROL#1--notas-importantes)
 1. Historia
 1. Activación
 1. [SideBar](https://github.com/ramunozp/GENELA/wiki/GENELA---SIDEBAR)
@@ -15,7 +15,11 @@ User control para proyectos GeneXus 10 Evolution 3 y GeneXus 15.
 1. 6
 1. 7
 
+
+
 ***
+
+
 
 ### **1- NOTAS IMPORTANTES**
 GENELA se compone de 7 UC, tal vez, por este motivo, cuando instalamos una nueva version, aveces genecus no es capas de generarlos todos de una sola vez. Para ello se debe hacer re-build all (siempre) hasta que instale todos los UC.
