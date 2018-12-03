@@ -5,7 +5,7 @@ User control para proyectos GeneXus 10 Evolution 3 y GeneXus 15.
 
 ### indice
 1. [Notas Importantes](https://github.com/ramunozp/GENELA/wiki/GENELA---USER-CONTROL#1--notas-importantes)
-1. Historia
+1. [Historia](https://github.com/ramunozp/GENELA/wiki/GENELA---USER-CONTROL#2--historia)
 1. Activación
 1. [SideBar](https://github.com/ramunozp/GENELA/wiki/GENELA---SIDEBAR)
 1. [TopBar](https://github.com/ramunozp/GENELA/wiki/GENELA---TOPBAR)
@@ -105,5 +105,5 @@ Esta versión tiene todas las funcionalidades, y su limitación es solo que apar
 * JQuery   
 * y más ...   
 
-## **3- Activación**
+### **3- Activación**
 
