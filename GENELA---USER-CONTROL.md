@@ -6,7 +6,7 @@ User control para proyectos GeneXus 10 Evolution 3 y GeneXus 15.
 ### indice
 1. Notas importantes
 1. Historia
-1. activación
+1. Activación
 1. GENELA UC
 1. TopBar
 1. Notify
@@ -72,36 +72,34 @@ Se le agregaron varios controles adicionales (AddOns). Ellos están basados, tam
 Los invito a que pruebes el otro UC disponible en el marketplace de GeneXus.   
 navBarPage:[ http://bit.ly/2p9Shn4]( http://bit.ly/2p9Shn4 )  
 
-### **Detalles de GENELA**
-Este UC pasa a ser un componente nativo de GeneXus, por lo tanto, no se tendrá ningún problema con todo lo que genera.   
-Para la versión ilimitada, detallo a continuación.   
+## **Condiciones de la versión lite y completa**
 
-Te dejo mis redes   
-Twitter: http://bit.ly/2kdfn6P   
-Youtube: https://t.co/AUCID8U129   
+### **Lite**
+Esta versión tiene todas las funcionalidades, y su limitación es solo que aparece la leyenda Lite con diferentes formas de destacado, en este caso, colores.
 
-Condiciones:   
-- No tiene restricción de uso.   
-- Actualizaciones gratis. Considera todo lo que hoy tiene el UC's, es decir:   
-    * TopBat   
-    * Side Bar   
-    * SweetAlert   
-    * Notify Panel   
-    * StatPanel   
-    * Graphics   
-    * Input Style   
-- No están consideradas las personalizaciones que el usuario pueda requerir.   
-- Se requiere ingresar un KEY que podrás generar una vez cancelado. Si no se ingresa, podrían aparecer leyendas en el UC que indiquen que no se esta ejecutando con la key valida.   
-- Una vez liberada una versión nueva, no se consideran errores de versiones anteriores, es decir, se trabaja siempre con la ultima versión publicada en el MarketPlace de GeneXus o por otra vía, en el caso de la versión ilimitada.   
-- Bugs se deben informar en el MarketPlace de GeneXus y en este Mail con el asunto "Bugs UC GENELA" y en el cuerpo indicar claramente el UC afectado, describir el problema, deseable, adjuntando imágenes y se responderá lo antes posible.   
-- Solo soporta GeneXus Evolution 3 y GeneXus 15.   
+### **Completa**
+* No tiene restricción de uso.   
+* Actualizaciones gratis. Considera todo lo que hoy tiene el UC's, es decir:   
+1. TopBat   
+1. Side Bar   
+1. SweetAlert   
+1. Notify Panel   
+1. StatPanel   
+1. Graphics   
+1. Input Style   
+* No están consideradas las personalizaciones que el usuario pueda requerir a menos que sea algo que se pueda dejar en la versión completa.   
+* Se requiere ingresar un KEY que podrás generar una vez cancelado. Si no se ingresa, podrían aparecer leyendas en el UC que indiquen que no se esta ejecutando con la key valida.   
+* Una vez liberada una versión nueva, no se consideran errores de versiones anteriores, es decir, se trabaja siempre con la ultima versión publicada en el MarketPlace de GeneXus o por otra vía, en el caso de la versión ilimitada.   
+* Bugs se deben informar en el MarketPlace de GeneXus y en este Mail con el asunto "Bugs UC GENELA" y en el cuerpo indicar claramente el UC afectado, describir el problema, deseable, adjuntando imágenes y se responderá lo antes posible.   
+* De manera oficial, solo soporta GeneXus Evolution 3 y GeneXus 15.   
+* El UC GENELA esta basado en controles y template existentes en la WEB, por lo tanto su comportamiento esta sujeto a como funcionan los originales.   
 
-** El UC GENELA esta basado en controles y template existentes en la WEB, por lo tanto su comportamiento esta sujeto a como funcionan los originales, los cuales pudieran haver sido reconstruidos para adaptarse a GeneXus.   
+## Tecnologias   
+* Se reconstruyo completamente usando Bootstrap V4 con usando el modulo de FlexBox.   
+* CSS's reconstruidos usando lenguaje de programación de hojas de estilo SASS.   
+* HTML5   
+* JQuery   
+* y más ...   
 
-Tecnologias   
-- Se reconstruyo completamente usando Bootstrap V4 con usando el modulo de FlexBox.   
-- CSS's reconstruidos usando lenguaje de programación de hojas de estilo SASS.   
-- HTML5   
-- JQuery   
-y más ...   
+## **3- Activación**
 
