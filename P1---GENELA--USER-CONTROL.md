@@ -28,7 +28,7 @@ Como comprobarlo?
 
  En la carpeta web, abrir una consola y escribir el comando:
 
-`dir RAMP*`
+`C:\KB\MIOS\PruebaNavBarEvo3\CSharpModel\web>dir RAMP*`
 
 
 Tras la ejecución, debería entregar el listado de los 7 UC's mas la carpeta. por ejemplo:
