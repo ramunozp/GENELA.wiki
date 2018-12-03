@@ -107,5 +107,5 @@ Esta versión tiene todas las funcionalidades, y su limitación es solo que apar
 
 ***
 
-### **3- Activación**
+### **3- ACTIVACIÓN**
 
