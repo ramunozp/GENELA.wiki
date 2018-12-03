@@ -1,110 +1,154 @@
-1- GENELA
+# 4- GENELA
 Esta version permite probar todas las opciones disponibles.
 Todas las opciones disponibles para este UC se utilizan desde el Data Provider (DP).
 La forma mas facil y dinamica de usar esto, es usar un Data Provider.
 
---nota: para los iconos AWESOME, se deben copiar la definición que entregan ellos, a menos que se indique lo contrario. por ejemplo:
-	<i class="fab fa-accessible-icon"></i>
+**nota**: para los iconos AWESOME, se deben copiar la definición que entregan ellos, a menos que se indique lo contrario. por ejemplo:
+	
+`
+<i class="fab fa-accessible-icon"></i>
+`
 
------ESTRUCTURA-------
-PROFILE:
-Seccion que permite panejar la parte del perfil, la seccion superior del sedebar.
+## PROFILE:
+Seccion qe permite panejar la parte del perfil, la seccion superior del sedebar.
 
-> icon: permite personalizar el icono junto al titulo. Este solo permite usar iconos de AWESOME FONT
+> **icon**: permite personalizar el icono junto al titulo. Este solo permite usar iconos de AWESOME FONT
 (https://fontawesome.com/icons?d=gallery)
-> title: Permite definir el titulo en el menú
-> pic: define icono de usuario. esta imagen puede ser cargada desde genexus, por ejemplo, solo basta definir el link de la imagen cargada en el modelo, es decir:
+> **title**: Permite definir el titulo en el menú
+> **pic**: define icono de usuario. esta imagen puede ser cargada desde genexus, por ejemplo, solo basta definir el link de la imagen cargada en el modelo, es decir:
 	imagen.link()
-> name: Nombre del usuario.
-> msg: Mensaje de bienvenida.
+> **name**: Nombre del usuario.
+> **msg**: Mensaje de bienvenida.
 
-CATEGORY
-Permite definir e lcontenid del menú.
+## CATEGORY
+Permite definir el contenido del menú.
 
-> CategoryItem: Categoria para el menú. Esto puede repetirce "N" veces, segun se necesite.
+> **CategoryItem**: Categoría para el menú. Esto puede repetirse "N" veces, según se necesite.
+>
+>> **id**: indice de la categoria.
+>> **name**: nombre de la categoria.
+>> **menu**: define la sección de los menus
+>>
+>>> **MenuItem**: corresponde a un item de menú
+Esto puede repetirse "N" veces, según se necesite.
+>>>> **id**: indice del menú
+>>>> **name**: nombre del menú
+>>>> **icon**: define el icono AWESOME FONT (https://fontawesome.com/icons?d=gallery) que acompaña el menu.
+>>>>
+>>>> **subMenu**: sección de las opciones de menú
+>>>>
+>>>>> **id**: indice del sub menu.
+>>>>> **name**: nombre de la opción
+>>>>> **url**: link de la opción. solo basta usar el método link de GeneXus, por ejemplo:
+	
+`ObjetoGX.link()`
 
->> id: indice de la categoria.
->> name: nombe de la categoria.
->> menu: define la sección de los menus
-
->>> MenuItem: corresponde a un item de menú
-Esto puede repetirce "N" veces, segun se necesite.
-
->>>> id: indice del menú
->>>> name: nombre del menú
->>>> icon: define el icono AWESOME FONT (https://fontawesome.com/icons?d=gallery) que acompaña el menu.
-
->>>> subMenu: seccion de las opciones de menú
-
->>>>> id: indice del sub menu.
->>>>> name: nombre de la opción
->>>>> url: link de la opción. solo basta usar el metodo link de genexus, por ejemplo:
-	ObjetoGX.link()
-
-VERSION
+## VERSION
 texto que se puede usar para desplegar la version de la aplicación
 
-URLLOGOUT
-link para deslogearce de la app.
+## URLLOGOUT
+link para deslogear de la app.
 
-THEMECOLORCUSTOM
-seccion que permite personalizar los colores principales de GENELA.
+## THEMECOLORCUSTOM
+Sección que permite personalizar los colores principales de GENELA.
 
-> color1: color principal. este color define la seccion del Profile, opciones de menú activa y version
-> color2: Color que define el color del menu inactivo.
-> color3: color de la barra vertical que marca el menu activo.
+> **color1**: color principal. este color define la sección del Profile, opciones de menú activa y version
+>
+> **color2**: Color que define el color del menu inactivo.
+>
+> **color3**: color de la barra vertical que marca el menu activo.
 
---nota: Los colores soportados son en formato RGB y HEX.
+**nota**: Los colores soportados son en formato RGB y HEX.
 
 ### Estructura de ejemplo
 
-`
-> GENELA_sideBar_sdtContentData
-> {
-> 	Profile
-> 	{
-> 		icon = "" 
-> 		title = "GENELA"
-> 		pic = GENELA_user.Link()
-> 		name = "Rodo!"
-> 		msg = "Welcome..." 
-> 	}
-> 	Category
-> 	{
-> 		CategoryItem
-> 		{
-> 			id = 1
-> 			name = "Category One" 
-> 			Menu
-> 			{
-> 				MenuItem
-> 				{
-> 					id = 1
-> 					name = "Demos" 
-> 					icon = "fa fa-home"
-> 					subMenu
-> 					{
-> 						subMenuItem
-> 						{
-> 							id = 1
-> 							name = "Notify" 
-> 							url = ADDONS_Notify.Link() 
-> 						}
-> 					}
-> 				}
-> 			}
-> 		}
-> 	}
-> 	version = 'version: x.x.x'
-> 	urlLogout = GENELA_Logout.Link()
-> 	themeColorCustom
-> 	{
-> 		color1 = "#660009" 
-> 		color2 = "#592727"
-> 		color3 = "#FFE900" 
-> 	}
-> }
-`
+    GENELA_sideBar_sdtContentData
+	
+    {
+	
+        Profile
+		
+        {
+		
+            icon = "" 
+			
+            title = "GENELA"
+            
+			pic = GENELA_user.Link()
+			
+            name = "Rodo!"
+            
+			msg = "Welcome..." 
+        
+		}
+        
+		Category
+        
+		{
+            
+			CategoryItem
+            
+			{
+                
+				id = 1
+                
+				name = "Category One" 
+                
+				Menu
+                
+				{
+                    
+					MenuItem
+                    
+					{
+                        
+						id = 1
+                        
+						name = "Demos" 
+                        
+						icon = "fa fa-home"
+                        
+						subMenu
+                        
+						{
+                            
+							subMenuItem
+                            
+							{
+                                
+								id = 1
+                                
+								name = "Notify" 
+                                
+								url = ADDONS_Notify.Link() 
+                            
+							}
+                        }
+						
+                    }
+					
+                }
+				
+            }
+			
+        }
+		
+        version = 'version: x.x.x'
+        
+		urlLogout = GENELA_Logout.Link()
+        
+		themeColorCustom
+        
+		{
+            
+			color1 = "#660009" 
+            
+			color2 = "#592727"
+            
+			color3 = "#FFE900" 
+        }
+		
+    }
 
 2- TOPBAR
 Esta barra permite visualizar en que opcion de menu se esta, mostrando el titulo del objeto cargado. 
