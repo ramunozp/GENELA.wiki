@@ -6,7 +6,7 @@ User control para proyectos GeneXus 10 Evolution 3 y GeneXus 15.
 ### indice
 1. [Notas Importantes](https://github.com/ramunozp/GENELA/wiki/GENELA---USER-CONTROL#1--notas-importantes)
 1. [Historia](https://github.com/ramunozp/GENELA/wiki/GENELA---USER-CONTROL#2--historia)
-1. [Instalación](https://github.com/ramunozp/GENELA/wiki/P1---GENELA--USER-CONTROL/_edit#3--instalación)
+1. [Instalación](https://github.com/ramunozp/GENELA/wiki/P1---GENELA--USER-CONTROL/_edit#3--instalacion)
 1. [SideBar](https://github.com/ramunozp/GENELA/wiki/GENELA---SIDEBAR)
 1. [TopBar](https://github.com/ramunozp/GENELA/wiki/GENELA---TOPBAR)
 1. Notify
@@ -107,48 +107,6 @@ Esta versión tiene todas las funcionalidades, y su limitación es solo que apar
 
 ***
 
-### **3- INSTALACIÓN**
+### **3- INSTALACION**
 Se debe seguir las indicaciones del siguiente video 
 [Instalación del UC](http://bit.ly/2KGmgKV)
-
-sasa
-sa
-s
-as
-as
-asasa
-sa
-s
-as
-as
-asasa
-sa
-s
-as
-as
-asasa
-sa
-s
-as
-as
-asasa
-sa
-s
-as
-as
-asasa
-sa
-s
-as
-as
-asasa
-sa
-s
-as
-as
-asasa
-sa
-s
-as
-as
-a
