@@ -3,7 +3,7 @@ Esta version permite probar todas las opciones disponibles.
 Todas las opciones disponibles para este UC se utilizan desde el Data Provider (DP).
 La forma mas facil y dinamica de usar esto, es usar un Data Provider.
 
-**nota**: para los iconos AWESOME, se deben copiar la definición que entregan ellos, a menos que se indique lo contrario. por ejemplo:
+**nota**: para los iconos AWESOME FONT 4.7.0 (https://fontawesome.com/v4.7.0/icons/), se deben copiar la definición que entregan ellos, a menos que se indique lo contrario. por ejemplo:
 	
 `
 <i class="fab fa-accessible-icon"></i>
@@ -149,4 +149,3 @@ Sección que permite personalizar los colores principales de GENELA.
         }
 		
     }
-
