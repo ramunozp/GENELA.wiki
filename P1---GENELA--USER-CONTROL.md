@@ -9,7 +9,7 @@ User control para proyectos GeneXus 10 Evolution 3 y GeneXus 15.
 1. [Instalación](https://github.com/ramunozp/GENELA/wiki/P1---GENELA--USER-CONTROL/_edit#3--instalacion)
 1. [SideBar](https://github.com/ramunozp/GENELA/wiki/GENELA---SIDEBAR)
 1. [TopBar](https://github.com/ramunozp/GENELA/wiki/P5-TOPBAR)
-1. Notify
+1. [Notify](https://github.com/ramunozp/GENELA/wiki/P6-NOTIFY)
 1. Sweet Alert
 1. Graphics
 1. 6
