@@ -22,9 +22,9 @@ User control para proyectos GeneXus 10 Evolution 3 y GeneXus 15.
 
 
 ### **1- NOTAS IMPORTANTES**
-GENELA se compone de 7 UC, tal vez, por este motivo, cuando instalamos una nueva version, aveces genecus no es capas de generarlos todos de una sola vez. Para ello se debe hacer re-build all (siempre) hasta que instale todos los UC.
+GENELA se compone de 7 UC, tal vez, por este motivo, cuando instalamos una nueva versión, abecés GeneXus no es capas de generarlos todos de una sola vez. Para ello se debe hacer re-build all (siempre) hasta que instale todos los UC.
 
-Como comprobarlo?
+¿Como comprobarlo?
 
  En la carpeta web, abrir una consola y escribir el comando:
 
