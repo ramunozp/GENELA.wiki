@@ -45,6 +45,10 @@ Esto puede repetirse "N" veces, según se necesite.
 >>>>> **url**: link de la opción. solo basta usar el método link de GeneXus, por ejemplo:
 >>>>>	
 >>>>>`ObjetoGX.link()`
+>>>>
+>>>
+>>
+>
 
 ## VERSION
 texto que se puede usar para desplegar la version de la aplicación
