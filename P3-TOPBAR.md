@@ -98,3 +98,6 @@ Sección que define el botón de desconexión en este menu.
     	}
     
     }
+
+### EmailRegister
+Aquí se debe ingresar un mail para que el control se desbloquee.
