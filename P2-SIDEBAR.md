@@ -17,7 +17,7 @@ Seccion qe permite panejar la parte del perfil, la seccion superior del sedebar.
 >
 > **pic**: define icono de usuario. esta imagen puede ser cargada desde GeneXus, por ejemplo, solo basta definir el link de la imagen cargada en el modelo, es decir:
 >
->	imagen.link()
+>	`imagen.link()`
 >
 > **name**: Nombre del usuario.
 >
