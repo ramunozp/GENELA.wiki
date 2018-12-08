@@ -55,6 +55,7 @@ Tras la ejecución, debería entregar el listado de los 7 UC's mas la carpeta. p
 Deben asegurarse que solo tienen una versión instalada, es decir, la completa o la lite (RAMP o RAMP-Lite).
 
 **EmailRegister**
+
 Este es un método disponible en todos los UC's que permite activarlo y desbloquear el uso. Aquí se debe ingresar un mail para que el control se desbloquee.
 
 ***
