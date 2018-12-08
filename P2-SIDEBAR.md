@@ -26,30 +26,30 @@ Seccion qe permite panejar la parte del perfil, la seccion superior del sedebar.
 ## CATEGORY
 Permite definir el contenido del menú.
 
-> **CategoryItem**: Categoría para el menú. Esto puede repetirse "N" veces, según se necesite.
+> _**CategoryItem**: Categoría para el menú. Esto puede repetirse "N" veces, según se necesite.
 >
->> **id**: indice de la categoria.
->> **name**: nombre de la categoria.
->> **menu**: define la sección de los menus
+>> _**id**: indice de la categoria.
+>> _**name**: nombre de la categoria.
+>> _**menu**: define la sección de los menus
 >>
->>> **MenuItem**: corresponde a un item de menú
+>>> _**MenuItem**: corresponde a un item de menú
 Esto puede repetirse "N" veces, según se necesite.
->>>> **id**: indice del menú
->>>> **name**: nombre del menú
->>>> **icon**: define el icono AWESOME FONT (https://fontawesome.com/icons?d=gallery) que acompaña el menu.
+>>>> _**id**: indice del menú
+>>>> _**name**: nombre del menú
+>>>> _**icon**: define el icono AWESOME FONT (https://fontawesome.com/icons?d=gallery) que acompaña el menu.
 >>>>
->>>> **subMenu**: sección de las opciones de menú
+>>>> _**subMenu**: sección de las opciones de menú
 >>>>
->>>>> **id**: indice del sub menu.
->>>>> **name**: nombre de la opción
->>>>> **url**: link de la opción. solo basta usar el método link de GeneXus, por ejemplo:
+>>>>> _**id**: indice del sub menu.
+>>>>> _**name**: nombre de la opción
+>>>>> _**url**: link de la opción. solo basta usar el método link de GeneXus, por ejemplo:
 >>>>>	
 >>>>>`ObjetoGX.link()`
->>>>/
+>>>>|
 >>>>
->>>/
+>>>|
 >>>
->>/
+>>|
 >>
 >/
 >
