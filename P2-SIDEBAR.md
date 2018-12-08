@@ -63,11 +63,11 @@ link para deslogear de la app, es decir, asignar el método `link()` del objeto 
 ## THEMECOLORCUSTOM
 Sección que permite personalizar los colores principales de GENELA.
 
-> **color1**: color principal. este color define la sección del Profile, opciones de menú activa y version
+> _color1_: color principal. este color define la sección del Profile, opciones de menú activa y version
 >
-> **color2**: Color que define el color del menu inactivo.
+> _color2_: Color que define el color del menu inactivo.
 >
-> **color3**: color de la barra vertical que marca el menu activo.
+> _color3_: color de la barra vertical que marca el menu activo.
 
 **nota**: Los colores soportados son en formato RGB y HEX.
 
