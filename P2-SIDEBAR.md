@@ -26,19 +26,19 @@ Seccion qe permite panejar la parte del perfil, la seccion superior del sedebar.
 ## CATEGORY
 Permite definir el contenido del menú.
 
-> **CategoryItem**: Categoría para el menú. Esto puede repetirse "N" veces, según se necesite.
+> ### **CategoryItem**: Categoría para el menú. Esto puede repetirse "N" veces, según se necesite.
 >
 >> **id**: indice de la categoria.
 >> **name**: nombre de la categoria.
 >> **menu**: define la sección de los menus
 >>
->>> **MenuItem**: corresponde a un item de menú
+>>> ### **MenuItem**: corresponde a un item de menú
 Esto puede repetirse "N" veces, según se necesite.
 >>>> **id**: indice del menú
 >>>> **name**: nombre del menú
 >>>> **icon**: define el icono AWESOME FONT (https://fontawesome.com/icons?d=gallery) que acompaña el menu.
 >>>>
->>>> **subMenu**: sección de las opciones de menú
+>>>> ### **subMenu**: sección de las opciones de menú
 >>>>
 >>>>> **id**: indice del sub menu.
 >>>>> **name**: nombre de la opción
@@ -53,6 +53,7 @@ Esto puede repetirse "N" veces, según se necesite.
 >>
 >.
 >
+
 ## VERSION
 texto que se puede usar para desplegar la version de la aplicación
 
