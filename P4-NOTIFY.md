@@ -1,1 +1,169 @@
-Welcome to the GENELA wiki!
+# Notify
+Corresponde a paneles que permiten generar paneles de notificaciones, las que cuentan con un titulo, mensaje, tipos de notificación y efectos visuales para la entrada y salida de la notificación.
+
+## Tipos de notificación
+Básicamente, existen 4 tipos de notificación, las que pudieran existir en todo tipo de elementos similares, los que se listan a continuación:
+1. Info (Información)
+1. Notice (Noticia)
+1. Error (Error)
+1. Success (Exito)
+
+## Efectos
+Efectos que están disponibles para ser asignados, tanto a la entrada, como a la salida de la notificación. La totalidad de ellos se pasan a listan a continuación:
+1. Bounce
+1. flash
+1. bounce
+1. pulse
+1. rubberBand
+1. Rubber Band
+1. shake
+1. headShake
+1. Head Shake
+1. swing
+1. tada
+1. wobble
+1. jello
+1. bounceIn
+1. Bounce In
+1. bounceInDown
+1. Bounce In Down
+1. bounceInLeft
+1. Bounce In Left
+1. bounceInRight
+1. Bounce In Right
+1. bounceInUp
+1. Bounce In Up
+1. bounceOut
+1. Bounce Out
+1. bounceOutDown
+1. bounceOutLeft
+1. bounceOutRight
+1. bounceOutUp
+1. fadeIn
+1. Fade In
+1. fadeInDown
+1. Fade In Down
+1. fadeInDownBig
+1. Fade In Down Big
+1. fadeInLeft
+1. Fade In Left
+1. fadeInLeftBig
+1. Fade In Left Big
+1. fadeInRight
+1. Fade In Right
+1. fadeInRightBig
+1. Fade In Right Big
+1. fadeInUp
+1. Fade In Up
+1. fadeInUpBig
+1. Fade In Up Big
+1. fadeOut
+1. Fade Out
+1. fadeOutDown
+1. Fade Out Down
+1. fadeOutDownBig
+1. Fade Out Down Big
+1. fadeOutLeft
+1. Fade Out Left
+1. fadeOutLeftBig
+1. Fade Out Left Big
+1. fadeOutRight
+1. Fade Out Right
+1. fadeOutRightBig
+1. Fade Out Right Big
+1. fadeOutUp
+1. Fade Out Up
+1. fadeOutUpBig
+1. Fade Out Up Big
+1. flipInX
+1. Flip In X
+1. flipInY
+1. Flip In Y
+1. flipOutX
+1. Flip Out X
+1. flipOutY
+1. Flip Out Y
+1. lightSpeedIn
+1. Light Speed In
+1. lightSpeedOut
+1. Light Speed Out
+1. rotateIn
+1. Rotate In
+1. rotateInDownLeft
+1. Rotate In Down Left
+1. rotateInDownRight
+1. Rotate In Down Right
+1. rotateInUpLeft
+1. Rotate In Up Left
+1. rotateInUpRight
+1. Rotate In Up Right
+1. rotateOut
+1. Rotate Out
+1. rotateOutDownLeft
+1. Rotate Out Down Left
+1. rotateOutDownRight
+1. Rotate Out Down Right
+1. rotateOutUpLeft
+1. Rotate Out Up Left
+1. rotateOutUpRight
+1. Rotate Out Up Right
+1. hinge
+1. jackInTheBox
+1. Jack In The Box
+1. rollIn
+1. Roll In
+1. rollOut
+1. Roll Out
+1. zoomIn
+1. Zoom In
+1. zoomInDown
+1. Zoom In Down
+1. zoomInLeft
+1. Zoom In Left
+1. zoomInRight
+1. Zoom In Right
+1. zoomInUp
+1. Zoom In Up
+1. zoomOut
+1. Zoom Out
+1. zoomOutDown
+1. Zoom Out Down
+1. zoomOutLeft
+1. Zoom Out Left
+1. zoomOutRight
+1. Zoom Out Right
+1. zoomOutUp
+1. Zoom Out Up
+1. slideInDown
+1. Slide In Down
+1. slideInLeft
+1. Slide In Left
+1. slideInRight
+1. Slide In Right
+1. slideInUp
+1. Slide In Up
+1. slideOutDown
+1. Slide Out Down
+1. slideOutLeft
+1. Slide Out Left
+1. slideOutRight
+1. Slide Out Right
+1. slideOutUp
+1. Slide Out Up
+
+## Métodos disponibles
+Al momento de programar, existen los siguientes métodos que se pueden usar con este control:
+1. EmailRegister
+1. setAniEnter
+1. setAniExit
+1. setIcon
+1. setTitle
+1. setMessage
+1. setShadow
+1. setDelay
+1. setType
+1. setWidth
+1. setAniSpeed
+1. setPosition
+1. showNotify
+
