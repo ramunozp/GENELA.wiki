@@ -55,10 +55,10 @@ Esto puede repetirse "N" veces, según se necesite.
 >
 
 ## VERSION
-texto que se puede usar para desplegar la version de la aplicación
+texto que se puede usar para desplegar la versión de la aplicación que se esta desarrollando.
 
 ## URLLOGOUT
-link para deslogear de la app.
+link para deslogear de la app, es decir, asignar el método `link()` del objeto a cargar.
 
 ## THEMECOLORCUSTOM
 Sección que permite personalizar los colores principales de GENELA.
