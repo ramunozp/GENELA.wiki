@@ -96,7 +96,7 @@ Esta versión tiene todas las funcionalidades, y su limitación es solo que apar
 * Una vez liberada una versión nueva, no se consideran errores de versiones anteriores, es decir, se trabaja siempre con la ultima versión publicada en el MarketPlace de GeneXus o por otra vía, en el caso de la versión ilimitada.   
 * Bugs se deben informar en el MarketPlace de GeneXus y en este Mail con el asunto "Bugs UC GENELA" y en el cuerpo indicar claramente el UC afectado, describir el problema, deseable, adjuntando imágenes y se responderá lo antes posible.   
 * De manera oficial, solo soporta GeneXus Evolution 3 y GeneXus 15.   
-* El UC GENELA esta basado en controles y template existentes en la WEB, por lo tanto su comportamiento esta sujeto a como funcionan los originales.   
+* El UC GENELA esta basado en controles y template existentes en la WEB, por lo tanto, su comportamiento esta sujeto a como funcionan los originales.   
 
 ## Tecnologias   
 * Se reconstruyo completamente usando Bootstrap V4 con usando el modulo de FlexBox.   
