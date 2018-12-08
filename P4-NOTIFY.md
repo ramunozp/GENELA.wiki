@@ -190,11 +190,17 @@ Aquí se debe ingresar un mail para que el control se desbloquee.
 
 ### setAniEnter
 
+Como se puede inferir de su nombre, este método establecer el efecto de entrada que usara la notificación al aparecer.
 
 ### setAniExit
 
+Similar al anterior, pero esta vez, es para establecer el efecto de salida.
 
 ### setIcon
+
+Permite establecer el icono que acompaña al titulo. Como el resto, usa iconos de AWESOME FONT 4.7. En este caso, se debe usar solo el icono sin los tag HTML, por ejemplo:
+
+El icono según AWESOM FONT `<i class="fa fa-free-code-camp" aria-hidden="true"></i>` y se debe usar así `fa fa-free-code-camp`
 
 
 ### setTitle
@@ -222,4 +228,3 @@ Aquí se debe ingresar un mail para que el control se desbloquee.
 
 
 ### showNotify
-
