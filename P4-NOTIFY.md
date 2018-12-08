@@ -167,3 +167,59 @@ Al momento de programar, existen los siguientes métodos que se pueden usar con 
 1. setPosition
 1. showNotify
 
+##  Métodos disponibles
+
+Este UC tiene un método importante, el cual permitirá activar este UC, los que se listan y describen a continuación.
+
+1. setAniEnter
+1. setAniExit
+1. setIcon
+1. setTitle
+1. setMessage
+1. setShadow
+1. setDelay
+1. setType
+1. setWidth
+1. setAniSpeed
+1. setPosition
+1. showNotify
+
+### EmailRegister
+
+Aquí se debe ingresar un mail para que el control se desbloquee.
+
+### setAniEnter
+
+
+### setAniExit
+
+
+### setIcon
+
+
+### setTitle
+
+
+### setMessage
+
+
+### setShadow
+
+
+### setDelay
+
+
+### setType
+
+
+### setWidth
+
+
+### setAniSpeed
+
+
+### setPosition
+
+
+### showNotify
+
