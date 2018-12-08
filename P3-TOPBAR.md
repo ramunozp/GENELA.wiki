@@ -18,8 +18,7 @@ Permite definir la sección inicial del menú.
 ## OPTIONS
 Define las opciones de menú.
 
-> **OptionsItem*
-Propiedades de un menú. Esto puede repetirse "N" veces, según se necesite.
+> **OptionsItem** Propiedades de un menú. Esto puede repetirse "N" veces, según se necesite.
 >
 >> _ico_: icono AWESOME FONT del menú.
 >>
