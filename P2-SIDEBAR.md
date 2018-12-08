@@ -12,11 +12,15 @@ Seccion qe permite panejar la parte del perfil, la seccion superior del sedebar.
 
 > **icon**: permite personalizar el icono junto al titulo. Este solo permite usar iconos de AWESOME FONT
 (https://fontawesome.com/icons?d=gallery)
+>
 > **title**: Permite definir el titulo en el menú
+>
 > **pic**: define icono de usuario. esta imagen puede ser cargada desde GeneXus, por ejemplo, solo basta definir el link de la imagen cargada en el modelo, es decir:
 >
 >	imagen.link()
+>
 > **name**: Nombre del usuario.
+>
 > **msg**: Mensaje de bienvenida.
 
 ## CATEGORY
