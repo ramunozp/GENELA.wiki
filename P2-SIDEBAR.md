@@ -46,8 +46,12 @@ Esto puede repetirse "N" veces, según se necesite.
 >>>>>	
 >>>>>`ObjetoGX.link()`
 >>>>
+>>>>
+>>>
 >>>
 >>
+>>
+>
 >
 
 ## VERSION
