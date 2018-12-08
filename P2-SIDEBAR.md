@@ -160,3 +160,9 @@ Sección que permite personalizar los colores principales de GENELA.
         }
 		
     }
+
+##  Métodos disponibles
+Este UC tiene un método importante, el cual permitirá activar este UC.
+
+### EmailRegister
+Aquí se debe ingresar un mail para que el control se desbloquee.
