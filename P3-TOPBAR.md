@@ -5,38 +5,40 @@ personalizable, al lado derecho.
 
 ## TITLEINFO
 Sección que define los adornos de la sección que informa el objeto cargado. por ejemplo:
-<< titulo objeto genexus >>, donde "<<" y ">>" serian los adornos.
+`<< titulo objeto genexus >>`, donde "<<" y ">>" serian los adornos.
 
 ## PANEL
 Permite definir la sección inicial del menú.
 
-> buttonIco: icono del menú en la barra.
-> imgProfile: define icono de usuario. puede ser la misma imagen cargada en el perfil.
-> nameProfile: define el nombre
-> profile: text ode adorno.
+> _buttonIco_: icono del menú en la barra en el TopBar.
+> _imgProfile_: define icono de usuario. puede ser la misma imagen cargada en el perfil.
+> _nameProfile_: define el nombre. 
+> _profile_: text ode adorno.
 
 ## OPTIONS
-define las opciones de menú
+Define las opciones de menú.
 
-> OptionsItem
-propiedades de un menú. Esto puede repetirse "N" veces, según se necesite.
+> **OptionsItem*
+Propiedades de un menú. Esto puede repetirse "N" veces, según se necesite.
 >
->> ico: icono AWESOME FONT del menú.
+>> _ico_: icono AWESOME FONT del menú.
 >>
->> name: Nombre del menú
+>> _name_: Nombre del menú
 >>
->> url: link del menú. para usarlo, solo basta usar el método link de GeneXus, por ejemplo:
-	
-`ObjetoGX.link()`
+>> _url_: link del menú. para usarlo, solo basta usar el método link de GeneXus, por ejemplo:
+>>	
+>>`ObjectGX.link()`
 
 ## LOGOUT
-sección que define el botón de desconexión en este menu. No esta disponible en la version lite.
+Sección que define el botón de desconexión en este menu. 
 
-> ico: icono AWESOME FONT del menú.
+**Nota**: No esta disponible el render en la version lite.
+
+> _ico_: icono AWESOME FONT del menú.
 >
-> name: titulo del menú.
+> _name_: titulo del menú.
 >
-> url: link del menú. mismo tratamiento de los anteriores.
+> _url_: link del menú. mismo tratamiento de los anteriores.
 
 ### Estructura de ejemplo
 
