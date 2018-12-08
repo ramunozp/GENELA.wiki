@@ -5,7 +5,7 @@ La forma mas facil y dinamica de usar esto, es usar un Data Provider.
 
 **nota**: para los iconos AWESOME FONT 4.7.0 (https://fontawesome.com/v4.7.0/icons/), se deben copiar la definición que entregan ellos, a menos que se indique lo contrario. por ejemplo:
 	
-`<i class="fa fa-sign-language" aria-hidden="true"></I>`
+`<i class="fa fa-sign-language" aria-hidden="true"></i>`
 
 ## PROFILE:
 Seccion qe permite panejar la parte del perfil, la seccion superior del sedebar.
