@@ -38,8 +38,8 @@ Esto puede repetirse "N" veces, según se necesite.
 >>>>> **id**: indice del sub menu.
 >>>>> **name**: nombre de la opción
 >>>>> **url**: link de la opción. solo basta usar el método link de GeneXus, por ejemplo:
-	
-`ObjetoGX.link()`
+>>>>>	
+>>>>>`ObjetoGX.link()`
 
 ## VERSION
 texto que se puede usar para desplegar la version de la aplicación
