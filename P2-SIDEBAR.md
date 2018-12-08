@@ -26,8 +26,8 @@ Seccion qe permite panejar la parte del perfil, la seccion superior del sedebar.
 ## CATEGORY
 Permite definir el contenido del menú.
 
-> ### **CategoryItem**: Categoría para el menú. Esto puede repetirse "N" veces, según se necesite.
->
+> ### **CategoryItem**: 
+> (Categoría para el menú. Esto puede repetirse "N" veces, según sé necesite.)
 >> **id**: indice de la categoria.
 >> **name**: nombre de la categoria.
 >> **menu**: define la sección de los menus
