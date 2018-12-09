@@ -1,3 +1,17 @@
+### indice
+1. [Notas Importantes](https://github.com/ramunozp/GENELA/wiki/P1---GENELA--USER-CONTROL#1--notas-importantes)
+1. [Historia](https://github.com/ramunozp/GENELA/wiki/P1---GENELA--USER-CONTROL#2--historia)
+1. [Instalación](https://github.com/ramunozp/GENELA/wiki/P1---GENELA--USER-CONTROL#3--instalacion)
+1. [SideBar](https://github.com/ramunozp/GENELA/wiki/P2-SIDEBAR#4--genela)
+1. [TopBar](https://github.com/ramunozp/GENELA/wiki/P5-TOPBAR)
+1. [Notify](https://github.com/ramunozp/GENELA/wiki/P6-NOTIFY)
+1. Sweet Alert
+1. Graphics
+1. 6
+1. 7
+
+***
+
 # 4- SIDEBAR
 Esta version permite probar todas las opciones disponibles.
 Todas las opciones disponibles para este UC se utilizan desde el Data Provider (DP).
