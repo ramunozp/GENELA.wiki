@@ -80,6 +80,8 @@ Se le agregaron varios controles adicionales (AddOns). Ellos están basados, tam
 Los invito a que pruebes el otro UC disponible en el marketplace de GeneXus.   
 navBarPage:[ http://bit.ly/2p9Shn4]( http://bit.ly/2p9Shn4 )  
 
+<a href="https://ibb.co/hZ2jTrz"><img src="https://i.ibb.co/rc5SXqr/Captura-de-pantalla-2018-12-09-a-la-s-19-16-56.png" alt="Captura-de-pantalla-2018-12-09-a-la-s-19-16-56" border="0"></a>
+
 ## **Condiciones de la versión lite y completa**
 
 ### **Lite**
