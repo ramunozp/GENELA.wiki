@@ -1,7 +1,7 @@
 # 4- GENELA
 Esta version permite probar todas las opciones disponibles.
 Todas las opciones disponibles para este UC se utilizan desde el Data Provider (DP).
-La forma mas facil y dinamica de usar esto, es usar un Data Provider.
+La forma más fácil y dinámica de usar esto, es usar un Data Provider.
 
 <a href="https://ibb.co/RyqpcS8"><img src="https://i.ibb.co/8cHD9Bk/Captura-de-pantalla-2018-12-09-a-la-s-16-51-36.png" alt="Captura-de-pantalla-2018-12-09-a-la-s-16-51-36" border="0"></a>
 
