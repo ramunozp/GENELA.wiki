@@ -94,91 +94,91 @@ Sección que permite personalizar los colores principales de GENELA.
 ### Estructura de ejemplo un DP
 
     GENELA_sideBar_sdtContentData
-	
+    
     {
-	
+    
         Profile
-		
+        
         {
-		
+        
             icon = "" 
-			
+            
             title = "GENELA"
             
             pic = GENELA_user.Link()
-			
+            
             name = "Rodo!"
             
             msg = "Welcome..." 
         
-	}
-	
-	Category
-	
-	{
-	
-		CategoryItem
-            
-		{
-               
-			id = 1
-               
-			name = "Category One" 
-                
-			Menu
-                
-			{
-                    
-			MenuItem
-                    
-			{
-                        
-				id = 1
-                        
-				name = "Demos" 
-                        
-				icon = "fa fa-home"
-                        
-				subMenu
-                        
-			{
-                            
-				subMenuItem
-                            
-				{
-                                
-					id = 1
-                                
-					name = "Notify" 
-                                
-					url = ADDONS_Notify.Link() 
-                            
-				}
-                        }
-						
-                    }
-					
-                }
-				
-            }
-			
         }
-		
+        
+        Category
+        
+        {
+            
+            CategoryItem
+            
+            {
+                
+                id = 1
+                
+                name = "Category One" 
+                
+                Menu
+                
+                {
+                    
+                    MenuItem
+                    
+                    {
+                        
+                        id = 1
+                        
+                        name = "Demos" 
+                        
+                        icon = "fa fa-home"
+                        
+                        subMenu
+                        
+                        {
+                            
+                            subMenuItem
+                            
+                            {
+                                
+                                id = 1
+                                
+                                name = "Notify" 
+                                
+                                url = ADDONS_Notify.Link() 
+                            
+                            }
+                        }
+                        
+                    }
+                    
+                }
+                
+            }
+            
+        }
+        
         version = 'version: x.x.x'
         
-	urlLogout = GENELA_Logout.Link()
+        urlLogout = GENELA_Logout.Link()
         
-	themeColorCustom
+        themeColorCustom
         
-	{
+        {
             
-		color1 = "" 
+            color1 = "" 
             
-		color2 = ""
+            color2 = ""
             
-		color3 = "" 
+            color3 = "" 
         }
-		
+        
     }
 
 ##  Métodos disponibles
