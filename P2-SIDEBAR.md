@@ -105,55 +105,55 @@ Sección que permite personalizar los colores principales de GENELA.
 			
             title = "GENELA"
             
-			pic = GENELA_user.Link()
+            pic = GENELA_user.Link()
 			
             name = "Rodo!"
             
-			msg = "Welcome..." 
+            msg = "Welcome..." 
         
-		}
+	}
         
-		Category
+	Category
         
+	{
+            
+		CategoryItem
+            
 		{
-            
-			CategoryItem
-            
+               
+			id = 1
+               
+			name = "Category One" 
+                
+			Menu
+                
 			{
-                
+                    
+			MenuItem
+                    
+			{
+                        
 				id = 1
-                
-				name = "Category One" 
-                
-				Menu
-                
+                        
+				name = "Demos" 
+                        
+				icon = "fa fa-home"
+                        
+				subMenu
+                        
+			{
+                            
+				subMenuItem
+                            
 				{
-                    
-					MenuItem
-                    
-					{
-                        
-						id = 1
-                        
-						name = "Demos" 
-                        
-						icon = "fa fa-home"
-                        
-						subMenu
-                        
-						{
-                            
-							subMenuItem
-                            
-							{
                                 
-								id = 1
+					id = 1
                                 
-								name = "Notify" 
+					name = "Notify" 
                                 
-								url = ADDONS_Notify.Link() 
+					url = ADDONS_Notify.Link() 
                             
-							}
+				}
                         }
 						
                     }
@@ -166,17 +166,17 @@ Sección que permite personalizar los colores principales de GENELA.
 		
         version = 'version: x.x.x'
         
-		urlLogout = GENELA_Logout.Link()
+	urlLogout = GENELA_Logout.Link()
         
-		themeColorCustom
+	themeColorCustom
         
-		{
+	{
             
-			color1 = "" 
+		color1 = "" 
             
-			color2 = ""
+		color2 = ""
             
-			color3 = "" 
+		color3 = "" 
         }
 		
     }
