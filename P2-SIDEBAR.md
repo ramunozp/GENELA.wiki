@@ -112,11 +112,11 @@ Sección que permite personalizar los colores principales de GENELA.
             msg = "Welcome..." 
         
 	}
-        
+	
 	Category
-        
+	
 	{
-            
+	
 		CategoryItem
             
 		{
