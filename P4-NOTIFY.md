@@ -1,6 +1,8 @@
 # Notify
 Corresponde a paneles que permiten generar paneles de notificaciones, las que cuentan con un titulo, mensaje, tipos de notificación y efectos visuales para la entrada y salida de la notificación.
 
+<a href="https://ibb.co/KNKrtxD"><img src="https://i.ibb.co/3fRCxmv/Captura-de-pantalla-2018-12-09-a-la-s-19-55-33.png" alt="Captura-de-pantalla-2018-12-09-a-la-s-19-55-33" border="0"></a>
+
 ## Tipos de notificación
 Básicamente, existen 4 tipos de notificación, las que pudieran existir en todo tipo de elementos similares, los que se listan a continuación:
 1. Info (Información)
