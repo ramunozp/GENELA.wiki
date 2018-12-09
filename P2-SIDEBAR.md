@@ -1,4 +1,4 @@
-# 4- GENELA
+# 4- SIDEBAR
 Esta version permite probar todas las opciones disponibles.
 Todas las opciones disponibles para este UC se utilizan desde el Data Provider (DP).
 La forma más fácil y dinámica de usar esto, es usar un Data Provider.
