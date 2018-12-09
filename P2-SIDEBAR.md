@@ -26,7 +26,7 @@ La forma más fácil y dinámica de usar esto, es usar un Data Provider.
 <a href="https://ibb.co/Bty8Tby"><img src="https://i.ibb.co/zrXKPpX/Captura-de-pantalla-2018-12-09-a-la-s-19-19-00.png" alt="Captura-de-pantalla-2018-12-09-a-la-s-19-19-00" border="0"></a>
 
 ## PROFILE:
-Seccion qe permite panejar la parte del perfil, la seccion superior del sedebar.
+Seccion qe permite panejar la parte del perfil, la sección superior del sedebar.
 
 <a href="https://ibb.co/qN7b86t"><img src="https://i.ibb.co/m9bQKpL/Captura-de-pantalla-2018-12-09-a-la-s-19-20-35.png" alt="Captura-de-pantalla-2018-12-09-a-la-s-19-20-35" border="0"></a>
 
