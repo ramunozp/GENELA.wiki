@@ -1,6 +1,8 @@
 # GENELA UC v 1.2.1
 User control para proyectos GeneXus 10 Evolution 3 y GeneXus 15.
 
+![](https://ibb.co/NxpPD8h)
+
 ## Manual basico
 
 ### indice
