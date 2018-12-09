@@ -5,6 +5,11 @@ personalizable, al lado derecho.
 
 <a href="https://ibb.co/474Jtv0"><img src="https://i.ibb.co/HVGX4w9/Captura-de-pantalla-2018-12-09-a-la-s-20-04-59.png" alt="Captura-de-pantalla-2018-12-09-a-la-s-20-04-59" border="0"></a>
 
+## ESTRUCTURA
+La siguiente estructura se define para manejar los componentes del control.
+
+<a href="https://ibb.co/FnzTY4n"><img src="https://i.ibb.co/g6JKWZ6/Captura-de-pantalla-2018-12-09-a-la-s-20-08-31.png" alt="Captura-de-pantalla-2018-12-09-a-la-s-20-08-31" border="0"></a>
+
 ## TITLEINFO
 Sección que define los adornos de la sección que informa el objeto cargado. por ejemplo:
 `<< titulo objeto genexus >>`, donde "<<" y ">>" serian los adornos.
