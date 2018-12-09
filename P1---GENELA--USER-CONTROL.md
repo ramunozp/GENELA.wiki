@@ -17,8 +17,6 @@ User control para proyectos GeneXus 10 Evolution 3 y GeneXus 15.
 1. 6
 1. 7
 
-
-
 ***
 
 
