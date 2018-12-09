@@ -3,6 +3,8 @@ Esta barra permite visualizar en qué opción de menú se esta, mostrando el tí
 Ademas, tiene un icono para ocultar el menú (SideBar) y otro icono para un menú desplegable 
 personalizable, al lado derecho. 
 
+<a href="https://ibb.co/474Jtv0"><img src="https://i.ibb.co/HVGX4w9/Captura-de-pantalla-2018-12-09-a-la-s-20-04-59.png" alt="Captura-de-pantalla-2018-12-09-a-la-s-20-04-59" border="0"></a>
+
 ## TITLEINFO
 Sección que define los adornos de la sección que informa el objeto cargado. por ejemplo:
 `<< titulo objeto genexus >>`, donde "<<" y ">>" serian los adornos.
