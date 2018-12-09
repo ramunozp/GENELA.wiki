@@ -10,7 +10,7 @@ Básicamente, existen 4 tipos de notificación, las que pudieran existir en todo
 1. Error (Error)
 1. Success (Exito)
 
-## Efectos ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/1200px-Unofficial_JavaScript_logo_2.svg.png)
+## Efectos <a href="https://ibb.co/84gpJR8"><img src="https://i.ibb.co/84gpJR8/js-svg.png" alt="js-svg" border="0"></a>
 Efectos que están disponibles para ser asignados, tanto a la entrada, como a la salida de la notificación. La totalidad de ellos se pasan a listan a continuación:
 1. Bounce
 1. flash
