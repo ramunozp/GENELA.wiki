@@ -91,7 +91,7 @@ Sección que permite personalizar los colores principales de GENELA.
 
 **nota**: Los colores soportados son en formato RGB y HEX.
 
-### Estructura de ejemplo
+### Estructura de ejemplo un DP
 
     GENELA_sideBar_sdtContentData
 	
@@ -172,11 +172,11 @@ Sección que permite personalizar los colores principales de GENELA.
         
 		{
             
-			color1 = "#660009" 
+			color1 = "" 
             
-			color2 = "#592727"
+			color2 = ""
             
-			color3 = "#FFE900" 
+			color3 = "" 
         }
 		
     }
