@@ -14,12 +14,10 @@ User control para proyectos GeneXus 10 Evolution 3 y GeneXus 15.
 1. [Notify](https://github.com/ramunozp/GENELA/wiki/P4-NOTIFY#notify)
 1. Sweet Alert
 1. Graphics
-1. 6
-1. 7
+1. Input Style
+1. Stats Panel
 
 ***
-
-
 
 ### **1- NOTAS IMPORTANTES**
 GENELA se compone de 7 UC, tal vez, por este motivo, cuando instalamos una nueva versión, abecés GeneXus no es capas de generarlos todos de una sola vez. Para ello se debe hacer re-build all (siempre) hasta que instale todos los UC.
