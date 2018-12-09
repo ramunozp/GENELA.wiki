@@ -3,7 +3,7 @@ Esta version permite probar todas las opciones disponibles.
 Todas las opciones disponibles para este UC se utilizan desde el Data Provider (DP).
 La forma mas facil y dinamica de usar esto, es usar un Data Provider.
 
-<a href="https://ibb.co/zRthvHv"><img src="https://i.ibb.co/zRthvHv/Captura-de-pantalla-2018-12-09-a-la-s-16-51-36.png" alt="Captura-de-pantalla-2018-12-09-a-la-s-16-51-36" border="0"></a>
+<a href="https://ibb.co/r53Q5pk"><img src="https://i.ibb.co/c2wy28J/Captura-de-pantalla-2018-12-09-a-la-s-16-51-36.png" alt="Captura-de-pantalla-2018-12-09-a-la-s-16-51-36" border="0"></a>
 
 **nota**: para los iconos AWESOME FONT 4.7.0 (https://fontawesome.com/v4.7.0/icons/), se deben copiar la definición que entregan ellos, a menos que se indique lo contrario. por ejemplo:
 	
