@@ -28,6 +28,8 @@ La forma más fácil y dinámica de usar esto, es usar un Data Provider.
 ## PROFILE:
 Seccion qe permite panejar la parte del perfil, la seccion superior del sedebar.
 
+<a href="https://ibb.co/qN7b86t"><img src="https://i.ibb.co/m9bQKpL/Captura-de-pantalla-2018-12-09-a-la-s-19-20-35.png" alt="Captura-de-pantalla-2018-12-09-a-la-s-19-20-35" border="0"></a>
+
 > **icon**: permite personalizar el icono junto al titulo. Este solo permite usar iconos de AWESOME FONT
 (https://fontawesome.com/icons?d=gallery)
 >
