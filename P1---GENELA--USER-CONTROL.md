@@ -1,7 +1,7 @@
 # GENELA UC v 1.2.1
 User control para proyectos GeneXus 10 Evolution 3 y GeneXus 15.
 
-<a href="https://ibb.co/NxpPD8h"><img src="https://i.ibb.co/NxpPD8h/Captura-de-pantalla-2018-12-09-a-la-s-16-47-44.png" alt="Captura-de-pantalla-2018-12-09-a-la-s-16-47-44" border="0"></a>
+<a href="https://ibb.co/NxpPD8h"><img src="https://i.ibb.co/wyCXG9H/Captura-de-pantalla-2018-12-09-a-la-s-16-47-44.png" alt="Captura-de-pantalla-2018-12-09-a-la-s-16-47-44" border="0"></a>
 
 ## Manual basico
 
