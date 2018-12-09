@@ -1,1 +1,0 @@
-<div style="background:red;width:100%;height:20px">XXXXXX</div>
