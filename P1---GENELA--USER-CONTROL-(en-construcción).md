@@ -114,3 +114,11 @@ Esta versión tiene todas las funcionalidades, y su limitación es solo que apar
 ### **3- INSTALACION**
 Se debe seguir las indicaciones del siguiente video 
 [Instalación del UC](http://bit.ly/2KGmgKV)
+
+### OTROS VIDEOS
+
+1. [Demo](http://bit.ly/2IAW83L)
+1. [Update](http://bit.ly/2xJx2vb)
+1. [InputBox - Mascaras](http://bit.ly/2RVLM2n)
+1. [Colores](http://bit.ly/2SoRgDl)
+1. [MarketPlace](http://bit.ly/2JSS2YC)
