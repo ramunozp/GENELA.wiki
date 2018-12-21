@@ -13,6 +13,8 @@
 ***
 
 # SWEET ALERT
+Este control presenta ventanas de notificaciones de diferentes tipos, con efectos y diseños atractivos.
+
 
 1. EmailRegister
 1. EmailRegister
