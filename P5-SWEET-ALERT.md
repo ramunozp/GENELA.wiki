@@ -19,6 +19,11 @@ Este control presenta ventanas de mensajes emergentes (VME) de diferentes tipos,
 
 ## Metodos
 ### EmailRegister
+Aquí se debe ingresar un mail para que el control se desbloquee.
+
+En GeneXus
+`RAMP_AddOns_SweetAlert1.EmailRegister = "su@email"`
+
 ### msgSW
 Genera el render de la VME. Este método requiere de los siguientes parámetros de entrada
 * Title: Titulo del mensaje.
@@ -26,3 +31,7 @@ Genera el render de la VME. Este método requiere de los siguientes parámetros 
 * Text: Texto del VME.
 * ButtonColor: Color del botón. Este acepta colores en formato html.
 * buttonText: Texto del botón.
+
+En GeneXus
+`RAMP_AddOns_SweetAlert1.msgSW("Titulo", &RAMP_msgSW_Types, "Texto del mensaje, Texto del mensaje, Texto del mensaje, Texto del mensaje, Texto del mensaje, ", "red", "Confirmar todo")`
+
