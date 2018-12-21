@@ -231,6 +231,7 @@ En GeneXus
 `RAMP_AddOns_Notify1.setMessage( "Esto es una notificación bootstrap")`
 
 ### setShadow
+Muestra una sombra paralela
 
 En GeneXus
 `RAMP_AddOns_Notify1.setShadow( RAMP_Notify_Shadow.True)`
@@ -238,11 +239,13 @@ En GeneXus
 Donde, ** RAMP_Notify_Shadow** es un dominio en GeneXus. Tiene 2 valores posibles `True` y `False`
 
 ### setDelay
+Retraso en milisegundos antes de que se cierre el aviso
 
 En GeneXus
 `RAMP_AddOns_Notify1.setDelay(2000)`
 
 ### setType
+Tipo de aviso, 'notice', 'info', 'success', or 'error'.
 
 En GeneXus
 `RAMP_AddOns_Notify1.setType(&type)`
@@ -250,11 +253,13 @@ En GeneXus
 Donde, **&type**, es una variable GeneXus que esta basada en el dominio **type** la que tiene definidos todos los tipos de notificaciones antes mencionados.
 
 ### setWidth
+Ancho del aviso.
 
 En GeneXus
 `RAMP_AddOns_Notify1.setWidth(500)`
 
 ### setAniSpeed
+Velocidad a la que el aviso se anima al aparecer y cerrarse.
 
 En GeneXus
 `RAMP_AddOns_Notify1.setAniSpeed(RAMP_Notify_Animate_Speed.Slow)`
@@ -262,6 +267,7 @@ En GeneXus
 Donde, **RAMP_Notify_Animate_Speed** es un domino en GeneXus que tiene 3 opciones disponibles, `Slow`, `Normal` y `Fast`.
 
 ### setPosition
+Posición donde aparece la notificación.
 
 En GeneXus
 `RAMP_AddOns_Notify1.setPosition(RAMP_Notify_Position.Top_Right)`
@@ -269,7 +275,6 @@ En GeneXus
 donde, **RAMP_Notify_Position** es un dominio y tiene todas las posiciones que permite, en este caso, `Bottom_Left`, `Bottom_Right`, `Top_Left` y `Top_Right`.
 
 ### showNotify
-
 Este realizara el render del UC o dicho de otra forma, desplegara la notificación.
 
 En GeneXus
