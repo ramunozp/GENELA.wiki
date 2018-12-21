@@ -183,23 +183,6 @@ Al momento de programar, existen los siguientes métodos que se pueden usar con 
 1. setPosition
 1. showNotify
 
-##  Métodos disponibles
-
-Este UC tiene un método importante, el cual permitirá activar este UC, los que se listan y describen a continuación.
-
-1. setAniEnter
-1. setAniExit
-1. setIcon
-1. setTitle
-1. setMessage
-1. setShadow
-1. setDelay
-1. setType
-1. setWidth
-1. setAniSpeed
-1. setPosition
-1. showNotify
-
 ### EmailRegister
 
 Aquí se debe ingresar un mail para que el control se desbloquee.
@@ -236,11 +219,13 @@ En GeneXus
 `RAMP_AddOns_Notify1.setIcon("fa fa-free-code-camp")`
 
 ### setTitle
+Establece el titulo de la notificación.
 
 En GeneXus
 `RAMP_AddOns_Notify1.setTitle( "Notificación animada")`
 
 ### setMessage
+Mensaje de la notificación.
 
 En GeneXus
 `RAMP_AddOns_Notify1.setMessage( "Esto es una notificación bootstrap")`
