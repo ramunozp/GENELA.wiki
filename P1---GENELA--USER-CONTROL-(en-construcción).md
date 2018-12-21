@@ -33,21 +33,21 @@ Tras la ejecución, debería entregar el listado de los 7 UC's mas la carpeta. p
 
 	Mode                LastWriteTime         Length Name
 
-	----                -------------         ------ ----
+	----                -------------  ------ ----
 
-	d-----       02-12-2018     23:09                RAMP-Lite
+	d-----       02-12-2018     23:09        RAMP-Lite
 
-	-a----       02-12-2018     23:09              0 RAMP_AddOns_Graphics.1.02.00.VER
+	-a----       02-12-2018     23:09        0 RAMP_AddOns_Graphics.1.02.00.VER
 
-	-a----       02-12-2018     23:09              0 RAMP_addOns_inputTextStyles.1.02.00.VER
+	-a----       02-12-2018     23:09        0 RAMP_addOns_inputTextStyles.1.02.00.VER
 
-	-a----       02-12-2018     23:09              0 RAMP_AddOns_Notify.1.02.00.VER
+	-a----       02-12-2018     23:09        0 RAMP_AddOns_Notify.1.02.00.VER
 
-	-a----       02-12-2018     23:09              0 RAMP_AddOns_StatsPanels.1.02.00.VER
+	-a----       02-12-2018     23:09        0 RAMP_AddOns_StatsPanels.1.02.00.VER
 
-	-a----       02-12-2018     23:09              0 RAMP_GENELA_SideBar.1.02.00.VER
+	-a----       02-12-2018     23:09        0 RAMP_GENELA_SideBar.1.02.00.VER
 
-	-a----       02-12-2018     23:09              0 RAMP_GENELA_TopBar.1.02.00.VER`
+	-a----       02-12-2018     23:09        0 RAMP_GENELA_TopBar.1.02.00.VER`
 
 
 Deben asegurarse que solo tienen una versión instalada, es decir, la completa o la lite (RAMP o RAMP-Lite).
