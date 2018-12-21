@@ -13,10 +13,16 @@
 ***
 
 # Sweet Alert
-Este control presenta ventanas de notificaciones de diferentes tipos, con efectos y diseños atractivos.
+Este control presenta ventanas de mensajes emergentes (VME) de diferentes tipos, con efectos y diseños atractivos.
 
-
+<a href="https://ibb.co/Sxzq6rt"><img src="https://i.ibb.co/j5S78Ry/Captura-de-pantalla-2018-12-20-a-la-s-23-38-42.png" alt="Captura-de-pantalla-2018-12-20-a-la-s-23-38-42" border="0"></a>
 
 ## Metodos
-1. EmailRegister
-1. EmailRegister
+### EmailRegister
+### msgSW
+Genera el render de la VME. Este método requiere de los siguientes parámetros de entrada
+* Title: Titulo del mensaje.
+* Type: Tipo de VME. Este esta basado en un dominio llamado "RAMP_msgSW_Types" el cual tiene los siguientes valores, 'Success', 'Error', 'Warning', 'Info' y 'Question'.
+* Text: Texto del VME.
+* ButtonColor: Color del botón. Este acepta colores en formato html.
+* buttonText: Texto del botón.
