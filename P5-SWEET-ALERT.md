@@ -11,3 +11,8 @@
 1. Stats Panel
 
 ***
+
+# SWEET ALERT
+
+1. EmailRegister
+1. EmailRegister
