@@ -1,4 +1,4 @@
-_en construcción_
+_en construcción ..._
 
 # GENELA UC v 1.2.1
 User control para proyectos GeneXus 10 Evolution 3 y GeneXus 15.
