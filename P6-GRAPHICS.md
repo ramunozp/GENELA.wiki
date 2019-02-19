@@ -77,6 +77,8 @@ En GeneXus
 ### Como usar?
 Para usarlo, solo basta entregarle resultado del dataProvider a una variable del tipo del SDT, el cual debe estar asignado a la propiedad del UC llamada DATA (propiedades del UC).
 
+En GeneXus
+
 `&sdt_AddOns_Graphics = dp_AddOns_Graphics.Udp()`
 
 <imagen Properties UC>
