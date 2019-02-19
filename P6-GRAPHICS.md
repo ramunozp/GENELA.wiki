@@ -24,4 +24,50 @@ Este control permite generar gráficos, pudiendo escoger los siguientes tipos:
 
 Este control esta basado en un a estructura de datos (SDT) la cual es alimentada desde un "data provider" de GeneXus.
 
+<imagen>
 
+## SDT
+
+### LabelXAxis
+Es esta sección estará todos los "label" del eje X.
+* label -> Item: El valor del label en sí. Deben haber tantos, como datos a graficar.
+
+### Graphics -> GraphicsItem
+Aquí esta todo lo relacionado con el gráfico. Esta se puede repetir tantas veces como datos a graficar.
+* Data -> DataItem: Agrupa los datos del grafico.
+* Attributes: atributos del grafico.
+  * label: etiqueta de los datos.
+  * colorBorder: color de borde.
+  * borderWidth: ancho del borde.
+  * fill: rellenar.
+  * pointBackgroundColor: color de los puntos.
+  * pointBorderColor: color del borde de los puntos.
+  * pointHoverBackgroundColor: color del punto al tener el foco del mouse.
+  * pointHoverBorderColor: color del bordel al tener el foco del mouse.
+  * type: tipo de grafico.
+  * borderDash: tamaño el borde.
+  * tension: 
+* ColorRender -> background: color del grafico.
+* Options: Opciones adicionales que son aplicables al gráfico completo.
+  * Legend: atributos para la leyenda.
+    * fontColorLegend: color de la fuente.
+    * fontSizeLegend: tamaño de la fuente.
+    * display: si se despliega o no en el render (true o false).
+    * position: posición de la leyenda. los valores posibles son top, right, left, bottom
+  * Title: Titulo del gráfico.
+    * title: titulo en sí.
+    * fontColorTitle: color de la fuente.
+    * fontSizeTitle: tamaño de la fuente.
+  * Scale: escala del grafico, pudiendo indicarle el máximo y el mínimo rango de datos a visualizar.
+    * suggestedMin: valor minimo.
+    * suggestedMax: valor Maximo
+  * width: ancho Maximo del renderizado. Por lo general se manejan en porcentajes, ejemplo 99% lo que ocupara el 99% del contenedor.
+  * border_whidth: indica el ancho del borde del renderizado.
+  * border_color: color del borde.
+  * border_type: tipo de borde. Los valores posibles son none, hidden, dotted, dashed, solid, double, groove, ridge, inset, outside.
+
+## Metodos
+### EmailRegister
+
+
+Para usarlo, solo basta entregarle resultado del dataProvider a una variable del tipo del SDT, el cual debe estar asignado a la propiedad del UC llamada DATA (propiedades del UC).
