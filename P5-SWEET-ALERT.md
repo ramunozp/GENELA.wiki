@@ -36,3 +36,12 @@ Genera el render de la VME. Este método requiere de los siguientes parámetros 
 En GeneXus
 
 `RAMP_AddOns_SweetAlert1.msgSW("Titulo", &RAMP_msgSW_Types, "Texto del mensaje, Texto del mensaje, Texto del mensaje, Texto del mensaje, Texto del mensaje, ", "red", "Confirmar todo")`
+
+### mini_msgWS
+
+Despliega un mini mensaje al estilo este control (SW) como mini alerta.
+
+### wiz_msgWS
+
+Despliega un pequeño wizzard al estilo SW.
+
