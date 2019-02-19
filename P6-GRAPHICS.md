@@ -24,7 +24,7 @@ Este control permite generar gráficos, pudiendo escoger los siguientes tipos:
 
 Este control esta basado en un a estructura de datos (SDT) la cual es alimentada desde un "data provider" de GeneXus.
 
-<imagen>
+<imagen SDT>
 
 ## SDT
 
@@ -68,6 +68,15 @@ Aquí esta todo lo relacionado con el gráfico. Esta se puede repetir tantas vec
 
 ## Metodos
 ### EmailRegister
+Aquí se debe ingresar un mail para que el control se desbloquee.
 
+En GeneXus
 
+`RAMP_AddOns_SweetAlert1.EmailRegister = "su@email"`
+
+### Como usar?
 Para usarlo, solo basta entregarle resultado del dataProvider a una variable del tipo del SDT, el cual debe estar asignado a la propiedad del UC llamada DATA (propiedades del UC).
+
+`&sdt_AddOns_Graphics = dp_AddOns_Graphics.Udp()`
+
+<imagen Properties UC>
