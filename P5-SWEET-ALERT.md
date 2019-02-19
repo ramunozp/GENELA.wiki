@@ -41,7 +41,10 @@ En GeneXus
 
 Despliega un mini mensaje al estilo este control (SW) como mini alerta.
 
+(solo en la version completa)
+
 ### wiz_msgWS
 
 Despliega un pequeño wizzard al estilo SW.
 
+(solo en la version completa)
