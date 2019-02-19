@@ -11,3 +11,17 @@
 1. Stats Panel
 
 ***
+
+# Graphics
+
+Este control permite generar gráficos, pudiendo escoger los siguientes tipos:
+1. Bar
+1. Line
+1. Radar
+1. Pie
+1. Doughnut
+1. polarArea
+
+Este control esta basado en un a estructura de datos (SDT) la cual es alimentada desde un "data provider" de GeneXus.
+
+
